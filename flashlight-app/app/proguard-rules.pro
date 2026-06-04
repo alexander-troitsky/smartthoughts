@@ -1,0 +1,1 @@
+-keep class space.nonius.flashlight.** { *; }

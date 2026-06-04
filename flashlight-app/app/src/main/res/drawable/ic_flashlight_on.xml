@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Flashlight body (on state — yellow) -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M7,2 L17,2 L20,8 L4,8 Z" />
+    <path
+        android:fillColor="#FFC200"
+        android:pathData="M6,8 L18,8 L16,22 L8,22 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M9,10 L15,10 L14,14 L10,14 Z" />
+
+    <!-- Light rays -->
+    <path
+        android:strokeColor="#FFD600"
+        android:strokeWidth="1.5"
+        android:pathData="M12,2 L12,0" />
+    <path
+        android:strokeColor="#FFD600"
+        android:strokeWidth="1.5"
+        android:pathData="M17,3.5 L18.5,2" />
+    <path
+        android:strokeColor="#FFD600"
+        android:strokeWidth="1.5"
+        android:pathData="M7,3.5 L5.5,2" />
+</vector>
